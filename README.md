@@ -2,6 +2,9 @@
 
 Projeto final do curso Geração Tech (IA Generativa e Engenharia de Prompts).
 Tema escolhido: **1. Agente de Triagem e Resposta Automática de E-mails**.
+Autor: **Gustavo Angelo**
+GitHub: [Gugangelo](https://github.com/Gugangelo)
+Portfólio: [gustavoangelo-portfolio.vercel.app](https://gustavoangelo-portfolio.vercel.app)
 
 Descrição do Tema 1: Fluxo n8n automatizado de ponta a ponta que monitora uma caixa de entrada do Gmail, usa um LLM (Google Gemini) para identificar e-mails que são oportunidades profissionais reais (vagas, freelances, projetos e parcerias), registra cada oportunidade em uma planilha do Google Sheets e envia automaticamente uma resposta educada ao remetente.
 
@@ -18,7 +21,6 @@ Descrição do Tema 1: Fluxo n8n automatizado de ponta a ponta que monitora uma 
 9. [Melhorias futuras](#9-melhorias-futuras)
 10. [Estrutura do repositório](#10-estrutura-do-repositório)
 11. [Tecnologias utilizadas](#11-tecnologias-utilizadas)
-12. [Autor](#12-autor)
 
 ---
 
@@ -333,9 +335,3 @@ Capturas de tela:
 - Gmail (gatilho e envio de respostas)
 - Google Sheets (registro das oportunidades)
 - Docker (execução local do n8n)
-
-## 12. Autor
-
-**Gustavo Angelo**
-GitHub: [Gugangelo](https://github.com/Gugangelo)
-Portfólio: [gustavoangelo-portfolio.vercel.app](https://gustavoangelo-portfolio.vercel.app)
