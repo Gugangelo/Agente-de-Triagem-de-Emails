@@ -296,7 +296,6 @@ Capturas de tela:
 
 ## 8. Limitações, riscos e privacidade
 
-- **Escopo da classificação.** O agente identifica intenção (oportunidade ou não) e categoria. Análise de sentimento e prioridade não fazem parte desta versão.
 - **Categoria sem lista fechada.** O prompt não restringe os valores de `categoria`, então o modelo pode variar o rótulo entre execuções.
 - **Sem filtro no gatilho.** O Gmail Trigger monitora toda a caixa de entrada, e o conteúdo dos e-mails é enviado à API do Gemini. Recomenda-se usar uma conta dedicada ou aplicar filtros por rótulo. No plano gratuito da API, os dados podem ser usados pelo provedor para melhoria de produtos, então consulte os termos vigentes antes de processar informações sensíveis.
 - **Resposta automática sem revisão humana.** Um falso positivo da classificação gera um e-mail enviado ao remetente. As regras do prompt reduzem o risco, mas não o eliminam.
@@ -307,7 +306,6 @@ Capturas de tela:
 
 ## 9. Melhorias futuras
 
-- Adicionar `sentimento` e `prioridade` ao schema, ao prompt e à planilha.
 - Restringir `categoria` a uma lista fechada de valores.
 - Filtrar o Gmail Trigger por rótulo ou palavra-chave.
 - Registrar também os e-mails descartados, com a justificativa do modelo.
